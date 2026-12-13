@@ -13,7 +13,7 @@ pipeline {
             steps {
                 echo 'Running first.py...'
                
-bat '"C:/Users/Druthi/AppData/Local/Programs/Python/Python315/python.exe" first.py'
+bat '"C:/Users/Druthi/AppData/Local/Programs/Python/Python315/python.exe" druthitest.py'
 
             }
         }
